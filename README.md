@@ -1,6 +1,6 @@
-# Bank Management WebApp (Streamlit Version)
+# Bank Management WebApp 
 
-A simple banking application built with **Python + Streamlit**.  
+A simple banking application built with **Python + OOP + Streamlit**.  
 This app provides a web‑based interface to create accounts, deposit/withdraw money, and manage details.
 
 ---
@@ -13,6 +13,7 @@ This app provides a web‑based interface to create accounts, deposit/withdraw m
 - Update details
 - Delete account
 - Web UI powered by Streamlit
+- Used OOP in Python
 
 ---
 
